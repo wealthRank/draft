@@ -1,0 +1,52 @@
+{
+  "verifiedAt": "2026-12-01T04:13:13.659Z",
+  "wallet": "injected EIP-1193 adapter using isolated Hardhat unlocked accounts; not MetaMask extension UI",
+  "isolatedRPC": "http://127.0.0.1:18545",
+  "results": [
+    {
+      "scenario": "A full payout",
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "paidOutWei": "10000000000000000000",
+      "totalRefundedWei": "0"
+    },
+    {
+      "scenario": "Funding failure refunds",
+      "address": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+      "paidOutWei": "0",
+      "totalRefundedWei": "3000000000000000000"
+    },
+    {
+      "scenario": "B approved final payout",
+      "address": "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+      "paidOutWei": "10000000000000000000",
+      "totalRefundedWei": "0"
+    },
+    {
+      "scenario": "B no progress refunds",
+      "address": "0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e",
+      "paidOutWei": "3000000000000000000",
+      "totalRefundedWei": "7000000000000000000"
+    },
+    {
+      "scenario": "Wrong network, rejected signature, excess input",
+      "passed": true
+    },
+    {
+      "scenario": "Project switching and wallet disconnect clear personal transaction access",
+      "passed": true
+    },
+    {
+      "scenario": "390px responsive layout",
+      "passed": true
+    },
+    {
+      "scenario": "No wallet read-only browsing",
+      "passed": true
+    },
+    {
+      "scenario": "Missing contract and invalid deployment chain ID fail closed and recover on refresh",
+      "passed": true
+    }
+  ],
+  "browserErrors": []
+}

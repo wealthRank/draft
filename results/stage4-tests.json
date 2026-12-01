@@ -1,0 +1,1044 @@
+{
+  "stats": {
+    "suites": 7,
+    "tests": 57,
+    "passes": 57,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-12-01T03:23:29.252Z",
+    "end": "2026-12-01T03:23:31.236Z",
+    "duration": 1984
+  },
+  "tests": [
+    {
+      "title": "T02/T03 accumulates deposits and rejects zero, creator and excess contributions",
+      "fullTitle": "Core crowdfunding T02/T03 accumulates deposits and rejects zero, creator and excess contributions",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 435,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "T04 blocks early settlement and contributions exactly at D0",
+      "fullTitle": "Core crowdfunding T04 blocks early settlement and contributions exactly at D0",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 17,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T04 a mined transaction at D0 rejects the contribution without changing raised",
+      "fullTitle": "Core crowdfunding T04 a mined transaction at D0 rejects the contribution without changing raised",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 16,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T05/T19/T26 mode=0 failed funding returns exact principal once",
+      "fullTitle": "Core crowdfunding T05/T19/T26 mode=0 failed funding returns exact principal once",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 46,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T05/T19/T26 mode=1 failed funding returns exact principal once",
+      "fullTitle": "Core crowdfunding T05/T19/T26 mode=1 failed funding returns exact principal once",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 33,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T06 handles an empty failed campaign without division by zero",
+      "fullTitle": "Core crowdfunding T06 handles an empty failed campaign without division by zero",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 18,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T07/T08/T26 A pays the creator exactly once only after deadline",
+      "fullTitle": "Core crowdfunding T07/T08/T26 A pays the creator exactly once only after deadline",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 29,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T08 A rejects all staged-only operations",
+      "fullTitle": "Staged governance T08 A rejects all staged-only operations",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 16,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T09/T10/T11 guards startup, progress and voting permissions and duplicate calls",
+      "fullTitle": "Staged governance T09/T10/T11 guards startup, progress and voting permissions and duplicate calls",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 43,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T12 exactly 50% approval fails and refunds the remaining seven",
+      "fullTitle": "Staged governance T12 exactly 50% approval fails and refunds the remaining seven",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 35,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T13/T17/T26 70% approval pays seven only after D2",
+      "fullTitle": "Staged governance T13/T17/T26 70% approval pays seven only after D2",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 41,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T14/T20/T26 no votes, progress=false: fixed pro-rata refunds in reverse order",
+      "fullTitle": "Staged governance T14/T20/T26 no votes, progress=false: fixed pro-rata refunds in reverse order",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 41,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T14/T20/T26 no votes, progress=true: fixed pro-rata refunds in reverse order",
+      "fullTitle": "Staged governance T14/T20/T26 no votes, progress=true: fixed pro-rata refunds in reverse order",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 41,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T15/T18 unclaimed startup refunds all ten, late funding settlement=false",
+      "fullTitle": "Staged governance T15/T18 unclaimed startup refunds all ten, late funding settlement=false",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 31,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T15/T18 unclaimed startup refunds all ten, late funding settlement=true",
+      "fullTitle": "Staged governance T15/T18 unclaimed startup refunds all ten, late funding settlement=true",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 30,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T16 closes startup and submission at D1 and voting at D2",
+      "fullTitle": "Staged governance T16 closes startup and submission at D1 and voting at D2",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 27,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T21 exposes two wei rounding residue without changing any share",
+      "fullTitle": "Staged governance T21 exposes two wei rounding residue without changing any share",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 34,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T22 records a zero startup and still allows review",
+      "fullTitle": "Staged governance T22 records a zero startup and still allows review",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 27,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "deploys a staged campaign with separate submission and review deadlines",
+      "fullTitle": "Stage 2 deployment deploys a staged campaign with separate submission and review deadlines",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 14,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects zero creator",
+      "fullTitle": "Stage 2 deployment rejects zero creator",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects zero goal",
+      "fullTitle": "Stage 2 deployment rejects zero goal",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 9,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects past funding deadline",
+      "fullTitle": "Stage 2 deployment rejects past funding deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 12,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects funding deadline equals deployment time",
+      "fullTitle": "Stage 2 deployment rejects funding deadline equals deployment time",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 9,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects single mode with submission deadline",
+      "fullTitle": "Stage 2 deployment rejects single mode with submission deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 11,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects single mode with review deadline",
+      "fullTitle": "Stage 2 deployment rejects single mode with review deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 9,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects staged submission before funding deadline",
+      "fullTitle": "Stage 2 deployment rejects staged submission before funding deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects staged submission equals funding deadline",
+      "fullTitle": "Stage 2 deployment rejects staged submission equals funding deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects staged review before submission",
+      "fullTitle": "Stage 2 deployment rejects staged review before submission",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects staged review equals submission",
+      "fullTitle": "Stage 2 deployment rejects staged review equals submission",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects invalid mode",
+      "fullTitle": "Stage 2 deployment rejects invalid mode",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "deploys a single-payment campaign in Funding with the specified parameters",
+      "fullTitle": "Stage 2 deployment deploys a single-payment campaign in Funding with the specified parameters",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 15,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "reports the exact actors and amounts throughout approved staged payout",
+      "fullTitle": "Consumer-visible transaction events reports the exact actors and amounts throughout approved staged payout",
+      "file": "D:\\互联网金融\\test\\events.ts",
+      "duration": 34,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "reports rejected review and actual refund amount",
+      "fullTitle": "Consumer-visible transaction events reports rejected review and actual refund amount",
+      "file": "D:\\互联网金融\\test\\events.ts",
+      "duration": 28,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T23 rejects a recursive refund, bubble failure=false",
+      "fullTitle": "Payment safety and accounting T23 rejects a recursive refund, bubble failure=false",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 32,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T23 rejects a recursive refund, bubble failure=true",
+      "fullTitle": "Payment safety and accounting T23 rejects a recursive refund, bubble failure=true",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 32,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T24 rolls back a refused refund and permits retry",
+      "fullTitle": "Payment safety and accounting T24 rolls back a refused refund and permits retry",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 31,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T24 refused creator payment rolls back, mode=0",
+      "fullTitle": "Payment safety and accounting T24 refused creator payment rolls back, mode=0",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 35,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T24 refused creator payment rolls back, mode=1",
+      "fullTitle": "Payment safety and accounting T24 refused creator payment rolls back, mode=1",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 65,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T25 extra forced ETH does not increase entitlement, mode=0",
+      "fullTitle": "Payment safety and accounting T25 extra forced ETH does not increase entitlement, mode=0",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 26,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T25 extra forced ETH does not increase entitlement, mode=1",
+      "fullTitle": "Payment safety and accounting T25 extra forced ETH does not increase entitlement, mode=1",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 37,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T20 fixed partial refunds are independent of claim order",
+      "fullTitle": "Payment safety and accounting T20 fixed partial refunds are independent of claim order",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 47,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T22 zero-value startup does not invoke a refusing receiver",
+      "fullTitle": "Payment safety and accounting T22 zero-value startup does not invoke a refusing receiver",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 35,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "reads consistent chain time and aggregated deposits without assuming an untouched instance",
+      "fullTitle": "Stage 4 consumer snapshot reads consistent chain time and aggregated deposits without assuming an untouched instance",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 29,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "distinguishes claimed, outstanding refunds and final rounding residue",
+      "fullTitle": "Stage 4 consumer snapshot distinguishes claimed, outstanding refunds and final rounding residue",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 56,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "zero-wei refunds remain claimable by flag and external deposits stay separate",
+      "fullTitle": "Stage 4 consumer snapshot zero-wei refunds remain claimable by flag and external deposits stay separate",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 35,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "reads a completed project and zero refundable amount",
+      "fullTitle": "Stage 4 consumer snapshot reads a completed project and zero refundable amount",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 37,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects truncated event history instead of underreporting liabilities",
+      "fullTitle": "Stage 4 consumer snapshot rejects truncated event history instead of underreporting liabilities",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 26,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects an address without contract code",
+      "fullTitle": "Stage 4 consumer snapshot rejects an address without contract code",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 12,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "odd total 101: 50 approval has terminal state 3",
+      "fullTitle": "Stage 4 system review odd total 101: 50 approval has terminal state 3",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 28,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "odd total 101: 51 approval has terminal state 2",
+      "fullTitle": "Stage 4 system review odd total 101: 51 approval has terminal state 2",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 26,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "refund rounded to zero can be claimed once without transferring money",
+      "fullTitle": "Stage 4 system review refund rounded to zero can be claimed once without transferring money",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 32,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "multiple deposits give one vote with the entire final contribution weight",
+      "fullTitle": "Stage 4 system review multiple deposits give one vote with the entire final contribution weight",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 33,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "last valid submission/vote timestamps are accepted, refundable state blocks further governance",
+      "fullTitle": "Stage 4 system review last valid submission/vote timestamps are accepted, refundable state blocks further governance",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 34,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "completed A state rejects deposits even if extra funds are offered",
+      "fullTitle": "Stage 4 system review completed A state rejects deposits even if extra funds are offered",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 23,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "one refusing supporter cannot block another supporter or settlement",
+      "fullTitle": "Stage 4 system review one refusing supporter cannot block another supporter or settlement",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 30,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "a receiver cannot re-enter a different write entry during startup payment",
+      "fullTitle": "Stage 4 system review a receiver cannot re-enter a different write entry during startup payment",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 39,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "large integer proportional payments do not overflow intermediate multiplication",
+      "fullTitle": "Stage 4 system review large integer proportional payments do not overflow intermediate multiplication",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 25,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [],
+  "passes": [
+    {
+      "title": "T02/T03 accumulates deposits and rejects zero, creator and excess contributions",
+      "fullTitle": "Core crowdfunding T02/T03 accumulates deposits and rejects zero, creator and excess contributions",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 435,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "T04 blocks early settlement and contributions exactly at D0",
+      "fullTitle": "Core crowdfunding T04 blocks early settlement and contributions exactly at D0",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 17,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T04 a mined transaction at D0 rejects the contribution without changing raised",
+      "fullTitle": "Core crowdfunding T04 a mined transaction at D0 rejects the contribution without changing raised",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 16,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T05/T19/T26 mode=0 failed funding returns exact principal once",
+      "fullTitle": "Core crowdfunding T05/T19/T26 mode=0 failed funding returns exact principal once",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 46,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T05/T19/T26 mode=1 failed funding returns exact principal once",
+      "fullTitle": "Core crowdfunding T05/T19/T26 mode=1 failed funding returns exact principal once",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 33,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T06 handles an empty failed campaign without division by zero",
+      "fullTitle": "Core crowdfunding T06 handles an empty failed campaign without division by zero",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 18,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T07/T08/T26 A pays the creator exactly once only after deadline",
+      "fullTitle": "Core crowdfunding T07/T08/T26 A pays the creator exactly once only after deadline",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 29,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T08 A rejects all staged-only operations",
+      "fullTitle": "Staged governance T08 A rejects all staged-only operations",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 16,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T09/T10/T11 guards startup, progress and voting permissions and duplicate calls",
+      "fullTitle": "Staged governance T09/T10/T11 guards startup, progress and voting permissions and duplicate calls",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 43,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T12 exactly 50% approval fails and refunds the remaining seven",
+      "fullTitle": "Staged governance T12 exactly 50% approval fails and refunds the remaining seven",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 35,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T13/T17/T26 70% approval pays seven only after D2",
+      "fullTitle": "Staged governance T13/T17/T26 70% approval pays seven only after D2",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 41,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T14/T20/T26 no votes, progress=false: fixed pro-rata refunds in reverse order",
+      "fullTitle": "Staged governance T14/T20/T26 no votes, progress=false: fixed pro-rata refunds in reverse order",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 41,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T14/T20/T26 no votes, progress=true: fixed pro-rata refunds in reverse order",
+      "fullTitle": "Staged governance T14/T20/T26 no votes, progress=true: fixed pro-rata refunds in reverse order",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 41,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T15/T18 unclaimed startup refunds all ten, late funding settlement=false",
+      "fullTitle": "Staged governance T15/T18 unclaimed startup refunds all ten, late funding settlement=false",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 31,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T15/T18 unclaimed startup refunds all ten, late funding settlement=true",
+      "fullTitle": "Staged governance T15/T18 unclaimed startup refunds all ten, late funding settlement=true",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 30,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T16 closes startup and submission at D1 and voting at D2",
+      "fullTitle": "Staged governance T16 closes startup and submission at D1 and voting at D2",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 27,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T21 exposes two wei rounding residue without changing any share",
+      "fullTitle": "Staged governance T21 exposes two wei rounding residue without changing any share",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 34,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T22 records a zero startup and still allows review",
+      "fullTitle": "Staged governance T22 records a zero startup and still allows review",
+      "file": "D:\\互联网金融\\test\\Crowdfunding.ts",
+      "duration": 27,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "deploys a staged campaign with separate submission and review deadlines",
+      "fullTitle": "Stage 2 deployment deploys a staged campaign with separate submission and review deadlines",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 14,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects zero creator",
+      "fullTitle": "Stage 2 deployment rejects zero creator",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects zero goal",
+      "fullTitle": "Stage 2 deployment rejects zero goal",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 9,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects past funding deadline",
+      "fullTitle": "Stage 2 deployment rejects past funding deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 12,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects funding deadline equals deployment time",
+      "fullTitle": "Stage 2 deployment rejects funding deadline equals deployment time",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 9,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects single mode with submission deadline",
+      "fullTitle": "Stage 2 deployment rejects single mode with submission deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 11,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects single mode with review deadline",
+      "fullTitle": "Stage 2 deployment rejects single mode with review deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 9,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects staged submission before funding deadline",
+      "fullTitle": "Stage 2 deployment rejects staged submission before funding deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects staged submission equals funding deadline",
+      "fullTitle": "Stage 2 deployment rejects staged submission equals funding deadline",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects staged review before submission",
+      "fullTitle": "Stage 2 deployment rejects staged review before submission",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects staged review equals submission",
+      "fullTitle": "Stage 2 deployment rejects staged review equals submission",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects invalid mode",
+      "fullTitle": "Stage 2 deployment rejects invalid mode",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "deploys a single-payment campaign in Funding with the specified parameters",
+      "fullTitle": "Stage 2 deployment deploys a single-payment campaign in Funding with the specified parameters",
+      "file": "D:\\互联网金融\\test\\deployment.ts",
+      "duration": 15,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "reports the exact actors and amounts throughout approved staged payout",
+      "fullTitle": "Consumer-visible transaction events reports the exact actors and amounts throughout approved staged payout",
+      "file": "D:\\互联网金融\\test\\events.ts",
+      "duration": 34,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "reports rejected review and actual refund amount",
+      "fullTitle": "Consumer-visible transaction events reports rejected review and actual refund amount",
+      "file": "D:\\互联网金融\\test\\events.ts",
+      "duration": 28,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T23 rejects a recursive refund, bubble failure=false",
+      "fullTitle": "Payment safety and accounting T23 rejects a recursive refund, bubble failure=false",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 32,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T23 rejects a recursive refund, bubble failure=true",
+      "fullTitle": "Payment safety and accounting T23 rejects a recursive refund, bubble failure=true",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 32,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T24 rolls back a refused refund and permits retry",
+      "fullTitle": "Payment safety and accounting T24 rolls back a refused refund and permits retry",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 31,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T24 refused creator payment rolls back, mode=0",
+      "fullTitle": "Payment safety and accounting T24 refused creator payment rolls back, mode=0",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 35,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T24 refused creator payment rolls back, mode=1",
+      "fullTitle": "Payment safety and accounting T24 refused creator payment rolls back, mode=1",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 65,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T25 extra forced ETH does not increase entitlement, mode=0",
+      "fullTitle": "Payment safety and accounting T25 extra forced ETH does not increase entitlement, mode=0",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 26,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T25 extra forced ETH does not increase entitlement, mode=1",
+      "fullTitle": "Payment safety and accounting T25 extra forced ETH does not increase entitlement, mode=1",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 37,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "T20 fixed partial refunds are independent of claim order",
+      "fullTitle": "Payment safety and accounting T20 fixed partial refunds are independent of claim order",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 47,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "T22 zero-value startup does not invoke a refusing receiver",
+      "fullTitle": "Payment safety and accounting T22 zero-value startup does not invoke a refusing receiver",
+      "file": "D:\\互联网金融\\test\\security.ts",
+      "duration": 35,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "reads consistent chain time and aggregated deposits without assuming an untouched instance",
+      "fullTitle": "Stage 4 consumer snapshot reads consistent chain time and aggregated deposits without assuming an untouched instance",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 29,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "distinguishes claimed, outstanding refunds and final rounding residue",
+      "fullTitle": "Stage 4 consumer snapshot distinguishes claimed, outstanding refunds and final rounding residue",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 56,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "zero-wei refunds remain claimable by flag and external deposits stay separate",
+      "fullTitle": "Stage 4 consumer snapshot zero-wei refunds remain claimable by flag and external deposits stay separate",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 35,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "reads a completed project and zero refundable amount",
+      "fullTitle": "Stage 4 consumer snapshot reads a completed project and zero refundable amount",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 37,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects truncated event history instead of underreporting liabilities",
+      "fullTitle": "Stage 4 consumer snapshot rejects truncated event history instead of underreporting liabilities",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 26,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "rejects an address without contract code",
+      "fullTitle": "Stage 4 consumer snapshot rejects an address without contract code",
+      "file": "D:\\互联网金融\\test\\snapshot.ts",
+      "duration": 12,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "odd total 101: 50 approval has terminal state 3",
+      "fullTitle": "Stage 4 system review odd total 101: 50 approval has terminal state 3",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 28,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "odd total 101: 51 approval has terminal state 2",
+      "fullTitle": "Stage 4 system review odd total 101: 51 approval has terminal state 2",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 26,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "refund rounded to zero can be claimed once without transferring money",
+      "fullTitle": "Stage 4 system review refund rounded to zero can be claimed once without transferring money",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 32,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "multiple deposits give one vote with the entire final contribution weight",
+      "fullTitle": "Stage 4 system review multiple deposits give one vote with the entire final contribution weight",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 33,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "last valid submission/vote timestamps are accepted, refundable state blocks further governance",
+      "fullTitle": "Stage 4 system review last valid submission/vote timestamps are accepted, refundable state blocks further governance",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 34,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "completed A state rejects deposits even if extra funds are offered",
+      "fullTitle": "Stage 4 system review completed A state rejects deposits even if extra funds are offered",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 23,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "one refusing supporter cannot block another supporter or settlement",
+      "fullTitle": "Stage 4 system review one refusing supporter cannot block another supporter or settlement",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 30,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "a receiver cannot re-enter a different write entry during startup payment",
+      "fullTitle": "Stage 4 system review a receiver cannot re-enter a different write entry during startup payment",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 39,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "large integer proportional payments do not overflow intermediate multiplication",
+      "fullTitle": "Stage 4 system review large integer proportional payments do not overflow intermediate multiplication",
+      "file": "D:\\互联网金融\\test\\system-review.ts",
+      "duration": 25,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

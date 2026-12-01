@@ -1,0 +1,4 @@
+# Preserve source and evidence bytes so recorded SHA256 hashes remain reproducible.
+* -text whitespace=cr-at-eol
+# Matplotlib emits harmless whitespace in SVG path data.
+*.svg whitespace=cr-at-eol,-blank-at-eol

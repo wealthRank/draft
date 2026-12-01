@@ -1,0 +1,187 @@
+{
+  "verifiedAt": "2026-12-01T03:21:48.938Z",
+  "environment": "isolated Hardhat simulated network",
+  "purpose": "functional smoke evidence; not the stage 6 controlled cost experiment",
+  "scenarios": [
+    {
+      "scenario": "A-completed",
+      "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "mode": 0,
+      "state": "Completed",
+      "raisedWei": "10000000000000000000",
+      "paidOutWei": "10000000000000000000",
+      "refundPoolWei": "0",
+      "totalRefundedWei": "0",
+      "balanceWei": "0",
+      "refunds": [],
+      "transactions": [
+        {
+          "operation": "contribute",
+          "hash": "0x2a1db9dacdcb73f3bd882132ca926bc3993c2c73071af757e8abc57417111152",
+          "gasUsed": "71963"
+        },
+        {
+          "operation": "contribute",
+          "hash": "0xb27cec43c174e932c00ca96df6c55591780edbbade12ac6b2940708becc96076",
+          "gasUsed": "54863"
+        },
+        {
+          "operation": "contribute",
+          "hash": "0xba0fe15c9eed4c0110e7d27e191ed7544c564698bdb6cea788729dd523b4b750",
+          "gasUsed": "54863"
+        },
+        {
+          "operation": "finalizeFunding",
+          "hash": "0x05a929a96d7f2c634a5609fecb9a127ceedb8d2d4d6c4734d13deba3841506b6",
+          "gasUsed": "49782"
+        },
+        {
+          "operation": "withdrawFinal",
+          "hash": "0xcae49a3ca0275bda4fbf798feb74ad21945f0ea52d646f1176ec1eed1319de6a",
+          "gasUsed": "61717"
+        }
+      ]
+    },
+    {
+      "scenario": "B-approved",
+      "contractAddress": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9",
+      "mode": 1,
+      "state": "Completed",
+      "raisedWei": "10000000000000000000",
+      "paidOutWei": "10000000000000000000",
+      "refundPoolWei": "0",
+      "totalRefundedWei": "0",
+      "balanceWei": "0",
+      "refunds": [],
+      "transactions": [
+        {
+          "operation": "contribute",
+          "hash": "0x6541e9146e92229b7bb71dd1b46ec5f46bc941f2d913444d5b88051e2f667020",
+          "gasUsed": "71963"
+        },
+        {
+          "operation": "contribute",
+          "hash": "0x3c08ea42fb7bf9c6c32f5e7009556c5ddd9495404fbd3b1cae27719f091cb246",
+          "gasUsed": "54863"
+        },
+        {
+          "operation": "contribute",
+          "hash": "0x4a8454ecee92675e408b60ebfcc4f82ee7b8dec49ee5ee27368e0fead19241cc",
+          "gasUsed": "54863"
+        },
+        {
+          "operation": "finalizeFunding",
+          "hash": "0x9f3ca05d1017d372f415e993a290fcb360a211fc88b8072b9898e030c885a79a",
+          "gasUsed": "49792"
+        },
+        {
+          "operation": "withdrawStartup",
+          "hash": "0x6cba39dfce43b0e46351ec9bba5363deb0c8eada0a3405ab716abe925d1d8cef",
+          "gasUsed": "81091"
+        },
+        {
+          "operation": "submitProgress",
+          "hash": "0xe05e61815f5a4b439f42c0e0743668cc4f95f78c0296ad80a47eb83692dc3c9c",
+          "gasUsed": "98458"
+        },
+        {
+          "operation": "voteYes",
+          "hash": "0x4df936cea7dbda6f7ac353d00e5bb97fbcc166b8cbdc119c9395743c229a5ee0",
+          "gasUsed": "76914"
+        },
+        {
+          "operation": "voteNo",
+          "hash": "0x970df0141300ab5af197aa9ca2f0a22787d7117017cc1559fa5bf446e5e44ecc",
+          "gasUsed": "76889"
+        },
+        {
+          "operation": "voteYes",
+          "hash": "0xa8c1c82ea1c8e712581227a97f5396388d46388f1c7d7c14046de60358782339",
+          "gasUsed": "59814"
+        },
+        {
+          "operation": "finalizeReview",
+          "hash": "0xc8d8f81bbf90a2029411b3b9dc4645f55087beb6db01a3f4b3af0f5747bbead2",
+          "gasUsed": "38893"
+        },
+        {
+          "operation": "withdrawFinal",
+          "hash": "0xd9dc58ac59ef0f0363dea5737c52b77f8d068131bfb6f59986f3a30cceadb779",
+          "gasUsed": "44617"
+        }
+      ]
+    },
+    {
+      "scenario": "B-no-progress-refunded",
+      "contractAddress": "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318",
+      "mode": 1,
+      "state": "Refundable",
+      "raisedWei": "10000000000000000000",
+      "paidOutWei": "3000000000000000000",
+      "refundPoolWei": "7000000000000000000",
+      "totalRefundedWei": "7000000000000000000",
+      "balanceWei": "0",
+      "refunds": [
+        {
+          "account": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+          "amountWei": "3500000000000000000"
+        },
+        {
+          "account": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "amountWei": "2100000000000000000"
+        },
+        {
+          "account": "0x90F79bf6EB2c4f870365E785982E1f101E93b906",
+          "amountWei": "1400000000000000000"
+        }
+      ],
+      "transactions": [
+        {
+          "operation": "contribute",
+          "hash": "0x1eab7b981c27c9a3ad77a076f5b6748896dcd9549258f815175756acf7dce1ec",
+          "gasUsed": "71963"
+        },
+        {
+          "operation": "contribute",
+          "hash": "0xe271857167df040e9306cb5352ed551bcdd753e5e94da7f950f22829b9c865ec",
+          "gasUsed": "54863"
+        },
+        {
+          "operation": "contribute",
+          "hash": "0xbf64f9c56bb37e23af1bdbc24f5972f46f4b8a4bbdebdb19e01e2220e6a0b0ca",
+          "gasUsed": "54863"
+        },
+        {
+          "operation": "finalizeFunding",
+          "hash": "0x683dca48345fb620199f89515e39fff5e16c5ba82c3a339404703be0535c98cc",
+          "gasUsed": "49792"
+        },
+        {
+          "operation": "withdrawStartup",
+          "hash": "0x1a2087ad22d1f1d94610ea5646f30c95f828573a5ebf24fdf6b5026e7090bbe2",
+          "gasUsed": "81091"
+        },
+        {
+          "operation": "finalizeReview",
+          "hash": "0xc79bf40cc78aa73c182e68a01004b7c8a38a4d1f31a518a3ccb4e1e3e3117127",
+          "gasUsed": "59014"
+        },
+        {
+          "operation": "claimRefund",
+          "hash": "0xd676d4e2415295273614a2a2574deedd27b51839fc6e53840a22e42510962030",
+          "gasUsed": "108388"
+        },
+        {
+          "operation": "claimRefund",
+          "hash": "0xab8067599b86d85af74f21c7563e6df1c312f66a63e56353bdc179a245f4261c",
+          "gasUsed": "74188"
+        },
+        {
+          "operation": "claimRefund",
+          "hash": "0x32b7447bcec9a4d2964658b841975d10b8be9af6e06e7f4800c13a478e10ed7c",
+          "gasUsed": "74188"
+        }
+      ]
+    }
+  ]
+}

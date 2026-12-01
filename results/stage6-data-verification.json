@@ -1,0 +1,16 @@
+{
+  "verifiedAt": "2026-12-01T06:06:58.496Z",
+  "runs": 24,
+  "groups": 8,
+  "transactions": 189,
+  "checks": [
+    "source and lock hashes",
+    "receipts and fees",
+    "deployment vs business sums",
+    "per-role Gas",
+    "event vs terminal accounting",
+    "independent account balances",
+    "three identical repetitions"
+  ],
+  "passed": true
+}

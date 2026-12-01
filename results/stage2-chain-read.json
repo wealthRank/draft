@@ -1,0 +1,36 @@
+{
+  "verifiedAt": "2026-12-01T02:43:09.465Z",
+  "chainId": 31337,
+  "campaigns": [
+    {
+      "label": "A",
+      "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "creator": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "goalWei": "10000000000000000000",
+      "goalETH": "10.0",
+      "mode": 0,
+      "state": "Funding",
+      "fundingDeadline": 1796179342,
+      "submissionDeadline": 0,
+      "reviewDeadline": 0,
+      "balanceWei": "0",
+      "deploymentTransaction": "0x08f758eb1d754ea19de7962faa33666c565d8b56a09ec72e41e7d7f99b966ccd",
+      "deploymentGasUsed": "184869"
+    },
+    {
+      "label": "B",
+      "address": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "creator": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "goalWei": "10000000000000000000",
+      "goalETH": "10.0",
+      "mode": 1,
+      "state": "Funding",
+      "fundingDeadline": 1796179342,
+      "submissionDeadline": 1796438542,
+      "reviewDeadline": 1796784142,
+      "balanceWei": "0",
+      "deploymentTransaction": "0xd6039c3dea3473674bf9acb63f6cfdba5ed3c92b8d1a19f13f40404330138837",
+      "deploymentGasUsed": "184972"
+    }
+  ]
+}
